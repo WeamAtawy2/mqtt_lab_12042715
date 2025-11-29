@@ -1,0 +1,91 @@
+Humidity publisher connected
+Published: {
+  id: '12042715',
+  sensor: 'humidity',
+  value: '30.6',
+  time: '2025-11-29T16:16:47.728Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'humidity',
+  value: '49.2',
+  time: '2025-11-29T16:16:52.729Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'humidity',
+  value: '49.5',
+  time: '2025-11-29T16:16:57.730Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'humidity',
+  value: '35.0',
+  time: '2025-11-29T16:17:02.738Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'humidity',
+  value: '41.8',
+  time: '2025-11-29T16:17:07.751Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'humidity',
+  value: '30.9',
+  time: '2025-11-29T16:17:12.753Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'humidity',
+  value: '47.5',
+  time: '2025-11-29T16:17:17.762Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'humidity',
+  value: '34.4',
+  time: '2025-11-29T16:17:22.777Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'humidity',
+  value: '48.2',
+  time: '2025-11-29T16:17:27.783Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'humidity',
+  value: '42.3',
+  time: '2025-11-29T16:17:32.785Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'humidity',
+  value: '33.1',
+  time: '2025-11-29T16:17:37.799Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'humidity',
+  value: '36.5',
+  time: '2025-11-29T16:17:42.808Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'humidity',
+  value: '44.4',
+  time: '2025-11-29T16:17:47.816Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'humidity',
+  value: '39.6',
+  time: '2025-11-29T16:17:52.816Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'humidity',
+  value: '35.9',
+  time: '2025-11-29T16:17:57.830Z'
+}

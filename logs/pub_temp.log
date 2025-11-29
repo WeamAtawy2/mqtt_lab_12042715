@@ -1,0 +1,283 @@
+Temperature publisher connected
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '24.5',
+  time: '2025-11-29T16:15:32.154Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '28.9',
+  time: '2025-11-29T16:15:35.156Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '27.4',
+  time: '2025-11-29T16:15:38.167Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '29.9',
+  time: '2025-11-29T16:15:41.173Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '27.5',
+  time: '2025-11-29T16:15:44.175Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '22.3',
+  time: '2025-11-29T16:15:47.184Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '23.8',
+  time: '2025-11-29T16:15:50.187Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '28.1',
+  time: '2025-11-29T16:15:53.199Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '23.6',
+  time: '2025-11-29T16:15:56.211Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '28.3',
+  time: '2025-11-29T16:15:59.215Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '26.1',
+  time: '2025-11-29T16:16:02.221Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '23.8',
+  time: '2025-11-29T16:16:05.236Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '25.2',
+  time: '2025-11-29T16:16:08.241Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '22.1',
+  time: '2025-11-29T16:16:11.249Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '22.2',
+  time: '2025-11-29T16:16:14.263Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '27.6',
+  time: '2025-11-29T16:16:17.271Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '21.8',
+  time: '2025-11-29T16:16:20.284Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '26.6',
+  time: '2025-11-29T16:16:23.288Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '27.6',
+  time: '2025-11-29T16:16:26.297Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '22.9',
+  time: '2025-11-29T16:16:29.313Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '26.2',
+  time: '2025-11-29T16:16:32.323Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '26.0',
+  time: '2025-11-29T16:16:35.329Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '21.2',
+  time: '2025-11-29T16:16:38.338Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '28.5',
+  time: '2025-11-29T16:16:41.350Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '23.5',
+  time: '2025-11-29T16:16:44.352Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '23.2',
+  time: '2025-11-29T16:16:47.365Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '22.9',
+  time: '2025-11-29T16:16:50.368Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '23.6',
+  time: '2025-11-29T16:16:53.369Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '28.5',
+  time: '2025-11-29T16:16:56.377Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '22.7',
+  time: '2025-11-29T16:16:59.392Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '27.7',
+  time: '2025-11-29T16:17:02.393Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '28.2',
+  time: '2025-11-29T16:17:05.400Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '29.9',
+  time: '2025-11-29T16:17:08.409Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '27.1',
+  time: '2025-11-29T16:17:11.424Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '21.0',
+  time: '2025-11-29T16:17:14.424Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '26.9',
+  time: '2025-11-29T16:17:17.430Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '27.8',
+  time: '2025-11-29T16:17:20.433Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '27.0',
+  time: '2025-11-29T16:17:23.439Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '20.1',
+  time: '2025-11-29T16:17:26.446Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '27.5',
+  time: '2025-11-29T16:17:29.461Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '22.3',
+  time: '2025-11-29T16:17:32.471Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '24.8',
+  time: '2025-11-29T16:17:35.481Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '23.9',
+  time: '2025-11-29T16:17:38.490Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '29.1',
+  time: '2025-11-29T16:17:41.491Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '24.3',
+  time: '2025-11-29T16:17:44.499Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '21.6',
+  time: '2025-11-29T16:17:47.503Z'
+}
+Published: {
+  id: '12042715',
+  sensor: 'temperature',
+  value: '22.7',
+  time: '2025-11-29T16:17:50.514Z'
+}
